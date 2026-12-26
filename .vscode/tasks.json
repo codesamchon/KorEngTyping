@@ -1,0 +1,22 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build Hanyoung Tray",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "-std=c++17",
+        "-Os", "-s", "-flto", "-static",
+        "-municode", "-mwindows",
+        "main.cpp",
+        "-limm32", "-lshell32", "-lgdi32", "-ladvapi32",
+        "-o", "hanyoung.exe"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ]
+}
